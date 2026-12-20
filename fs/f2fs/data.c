@@ -1018,7 +1018,7 @@ next:
 	else
 		bio_page = fio->page;
 
-	inode = bio_page->mapping->host;
+	inode = fio->page->mapping->host;
 
 	/* set submitted = true as a return value */
 	fio->submitted = true;
