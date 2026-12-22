@@ -7,6 +7,10 @@ jobs:
   build:
     runs-on: ubuntu-24.04
 
+    env:
+      KSU_VERSION_OVERRIDE: 33313
+      KSU_VERSION_TAG_OVERRIDE: v3.4.0-legacy
+
     strategy:
       fail-fast: false
       matrix:
