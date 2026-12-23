@@ -524,8 +524,6 @@ static int ksu_selinux_hide_init_thread(void *data)
     ksu_selinux_hide_add_type("droidspaces");
     ksu_selinux_hide_add_type("lsposed_file");
     ksu_selinux_hide_add_type("xposed_data");
-    # ksu_selinux_hide_add_type("msd_app");
-    # ksu_selinux_hide_add_type("msd_daemon");
 
 try_again:
     if (ksu_prepare_fake_status_page()) {
